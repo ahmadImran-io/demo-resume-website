@@ -3,11 +3,13 @@
 Simple resume website for Cloud Assignment.
 
 ## Live Link
-Paste your link here
+
+https://ahmadimran-io.github.io/demo-resume-website/
 
 ## Tech Used
+
 HTML, CSS, JavaScript
 
 ## How to Run
-Open index.html in browser
 
+Open index.html in browser
